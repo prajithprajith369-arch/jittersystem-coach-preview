@@ -21,9 +21,9 @@
 <meta name="twitter:description" content="Book a free 30-minute discovery call or a 45-minute $20 offer strategy session with Prajith of JitterSystem. Calls are on Google Meet.">
 <meta name="twitter:image" content="https://www.jittersystem.com/assets/img/og-jittersystem-x-v2.jpg">
 <script>(function(C,A,L){let p=function(a,ar){a.q.push(ar)};let d=C.document;C.Cal=C.Cal||function(){let cal=C.Cal;let ar=arguments;if(!cal.loaded){cal.ns={};cal.q=cal.q||[];d.head.appendChild(d.createElement("script")).src=A;cal.loaded=true}if(ar[0]===L){const api=function(){p(api,arguments)};const namespace=ar[1];api.q=api.q||[];if(typeof namespace==="string"){cal.ns[namespace]=cal.ns[namespace]||api;p(cal.ns[namespace],ar);p(cal,["initNamespace",namespace])}else p(cal,ar);return}p(cal,ar)}})(window,"https://app.cal.com/embed/embed.js","init");
-Cal("init",{origin:"https://app.cal.com"});Cal("ui",{theme:"light",layout:"month_view",cssVarsPerTheme:{light:{"cal-brand":"#1A1A1A"}}});
-document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-book]");if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();Cal("modal",{calLink:a.getAttribute("data-book"),config:{layout:"month_view",theme:"light"}})});
-document.addEventListener("DOMContentLoaded",function(){[["free","#cal-free","rsprajith/free-call"],["paid","#cal-paid","rsprajith/strategy-session"]].forEach(function(x){if(!document.querySelector(x[1]))return;Cal("init",x[0],{origin:"https://app.cal.com"});Cal.ns[x[0]]("inline",{elementOrSelector:x[1],calLink:x[2],layout:"month_view"});Cal.ns[x[0]]("ui",{theme:"light",layout:"month_view",cssVarsPerTheme:{light:{"cal-brand":"#1A1A1A"}}})})});</script>
+Cal("init",{origin:"https://app.cal.com"});Cal("ui",{theme:document.documentElement.classList.contains("dark")?"dark":"light",layout:"month_view",cssVarsPerTheme:{light:{"cal-brand":"#1A1A1A"},dark:{"cal-brand":"#F2F2E6"}}});
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-book]");if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();Cal("modal",{calLink:a.getAttribute("data-book"),config:{layout:"month_view",theme:document.documentElement.classList.contains("dark")?"dark":"light"}})});
+document.addEventListener("DOMContentLoaded",function(){[["free","#cal-free","rsprajith/free-call"],["paid","#cal-paid","rsprajith/strategy-session"]].forEach(function(x){if(!document.querySelector(x[1]))return;Cal("init",x[0],{origin:"https://app.cal.com"});Cal.ns[x[0]]("inline",{elementOrSelector:x[1],calLink:x[2],layout:"month_view"});Cal.ns[x[0]]("ui",{theme:document.documentElement.classList.contains("dark")?"dark":"light",layout:"month_view",cssVarsPerTheme:{light:{"cal-brand":"#1A1A1A"},dark:{"cal-brand":"#F2F2E6"}}})})});</script>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
@@ -47,6 +47,41 @@ html{scroll-padding-top:96px}
 @media (max-width: 420px){.js-free{display:none}}
 @media (max-width: 380px){header{gap:6px!important}nav[aria-label="Main"]{gap:6px!important}.js-navbook>*{padding:10px 9px!important;letter-spacing:0!important}}
 </style>
+<style id="js-dark">html.dark{color-scheme:dark}
+html.dark body{background:#141411}
+html.dark a{color:#F2F2E6}html.dark a:hover{color:#B9B9AA}
+html.dark [style*="color: #1A1A1A" i]:not([style*="-color: #1A1A1A" i]){color:#F2F2E6!important}
+html.dark [style*="color: #3d3d33" i]:not([style*="-color: #3d3d33" i]){color:#CFCFC2!important}
+html.dark [style*="color: #4a4a3a" i]:not([style*="-color: #4a4a3a" i]){color:#B9B9AA!important}
+html.dark [style*="color: #6b6b5c" i]:not([style*="-color: #6b6b5c" i]){color:#8F8F80!important}
+html.dark [style*="color: #FFFFEB" i]:not([style*="-color: #FFFFEB" i]){color:#141411!important}
+html.dark [style*="color: #D9D9C2" i]:not([style*="-color: #D9D9C2" i]){color:#3d3d33!important}
+html.dark [style*="color: #c9c9b4" i]:not([style*="-color: #c9c9b4" i]){color:#4a4a3a!important}
+html.dark [style*="color: #8A8A78" i]:not([style*="-color: #8A8A78" i]){color:#6b6b5c!important}
+html.dark [style*="background: #FFFFEB" i]:not([style*="background: transparent"]){background:#141411!important}
+html.dark [style*="background: #FFFFF6" i]:not([style*="background: transparent"]){background:#1A1A16!important}
+html.dark [style*="background: #F6F6DE" i]:not([style*="background: transparent"]){background:#1E1E19!important}
+html.dark [style*="background: #E4E4D0" i]:not([style*="background: transparent"]){background:#2A2A23!important}
+html.dark [style*="background: #D2C3B0" i]:not([style*="background: transparent"]){background:#2F2A24!important}
+html.dark [style*="background: #E4D8C8" i]:not([style*="background: transparent"]){background:#2F2A24!important}
+html.dark [style*="background: #FFFFFF" i]:not([style*="background: transparent"]){background:#1A1A16!important}
+html.dark [style*="background: #1A1A1A" i]:not([style*="background: transparent"]){background:#F2F2E6!important}
+html.dark [style*="solid #1A1A1A" i],html.dark [style*="dashed #1A1A1A" i]{border-color:#8F8F80!important}
+html.dark [style*="solid #E4E4D0" i],html.dark [style*="dashed #E4E4D0" i]{border-color:#2E2E27!important}
+html.dark [style*="solid #D2C3B0" i],html.dark [style*="dashed #D2C3B0" i]{border-color:#2F2A24!important}
+html.dark [style*="solid #4a4a3a" i],html.dark [style*="dashed #4a4a3a" i]{border-color:#5A5A4E!important}
+html.dark [style*="solid #FFFFEB" i],html.dark [style*="dashed #FFFFEB" i]{border-color:#B9B9AA!important}
+html.dark [style*="rgba(255,255,235,.35)"]{border-color:rgba(20,20,17,.25)!important}
+html.dark [style*="background: #1A1A1A" i]:not([style*="background: transparent"]){border-color:#F2F2E6!important}
+html.dark [aria-hidden="true"][style*="background: #E4E4D0" i]{background:#FFFFFF!important}
+html.dark svg g[fill="#1A1A1A"],html.dark svg [fill="#1A1A1A"]{fill:#F2F2E6}html.dark svg[stroke="#1A1A1A"],html.dark svg [stroke="#1A1A1A"]{stroke:#F2F2E6}
+html.dark input,html.dark textarea{color:#F2F2E6}html.dark input::placeholder{color:#8F8F80}
+html.dark .js-menu>summary{border-color:#8F8F80;color:#F2F2E6}html.dark .js-menu-panel{background:#141411;border-color:#8F8F80}html.dark .js-menu-panel a{color:#F2F2E6;border-bottom-color:#2E2E27}
+html.dark article img{filter:brightness(.92)}
+html.dark img[style*="border-radius: 50%"][style*="background: #E4E4D0" i]{background:#FFFFFF!important;filter:none}
+.js-theme-menu{display:none;align-items:center;gap:10px;width:100%;padding:14px 12px;font:inherit;font-size:17px;text-align:left;background:none;border:0;color:#1A1A1A;cursor:pointer}html.dark .js-theme-menu{color:#F2F2E6}@media (max-width: 520px){header .js-theme{display:none}.js-theme-menu{display:flex}}
+.js-theme{box-sizing:border-box;width:40px;height:40px;flex:0 0 40px;display:flex;align-items:center;justify-content:center;border:1px solid #E4E4D0;border-radius:999px;background:transparent;color:#1A1A1A;cursor:pointer;padding:0}html.dark .js-theme{border-color:#2E2E27;color:#F2F2E6}.js-theme:focus-visible{outline:2px solid currentColor;outline-offset:2px}@media (max-width: 520px){.js-theme{width:36px;height:36px;flex-basis:36px}}@media (max-width: 380px){.js-theme{width:32px;height:32px;flex-basis:32px}}</style>
+<script>(function(){try{var t=localStorage.getItem("js-theme")}catch(e){}if(t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.classList.add("dark")})()</script>
 </head>
 <body>
 <div style="background: #FFFFEB; color: #1A1A1A; font-family: 'Fira Sans', system-ui, sans-serif">
@@ -65,7 +100,7 @@ html{scroll-padding-top:96px}
 </span>
 <span class="js-navaudit" style="display: contents"><a href="../#audit" style="text-decoration: none; color: #1A1A1A; background: transparent; border: 1px solid #1A1A1A; white-space: nowrap; font-family: 'Fira Code', monospace; letter-spacing: 0.04em; font-size: 13px; font-weight: 500; border-radius: 999px; padding: 11px 18px">Free audit</a></span>
 <span class="js-navbook" style="display: contents"><a href="../booking/#free-call" data-book="rsprajith/free-call" style="text-decoration: none; color: #FFFFEB; background: #1A1A1A; border: 1px solid #1A1A1A; white-space: nowrap; font-family: 'Fira Code', monospace; letter-spacing: 0.04em; font-size: 13px; font-weight: 500; border-radius: 999px; padding: 11px 18px"><span>Book a<span class="js-free"> free</span> call</span></a></span>
-<details class="js-menu"><summary aria-label="Menu"><svg class="ic-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic-x" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary><div class="js-menu-panel" onclick="if(event.target.closest('a'))this.parentNode.open=false"><a href="../about/">About</a><a href="../blog/">Blog</a><a href="../#pricing">Pricing</a><a href="../plans/">Compare plans</a><a href="../#audit">Free audit</a><a href="../#faq">Questions</a></div></details>
+<button type="button" class="js-theme" aria-label="Switch dark mode" title="Dark mode" onclick="var d=document.documentElement.classList.toggle('dark');try{localStorage.setItem('js-theme',d?'dark':'light')}catch(e){}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button><details class="js-menu"><summary aria-label="Menu"><svg class="ic-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic-x" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary><div class="js-menu-panel" onclick="if(event.target.closest('a'))this.parentNode.open=false"><a href="../about/">About</a><a href="../blog/">Blog</a><a href="../#pricing">Pricing</a><a href="../plans/">Compare plans</a><a href="../#audit">Free audit</a><a href="../#faq">Questions</a><button type="button" class="js-theme-menu" onclick="var d=document.documentElement.classList.toggle('dark');try{localStorage.setItem('js-theme',d?'dark':'light')}catch(e){}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>Dark mode</button></div></details>
 </nav>
 </header>
 </div>
