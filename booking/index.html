@@ -25,6 +25,9 @@ Cal("init",{origin:"https://app.cal.com"});Cal("ui",{theme:document.documentElem
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-book]");if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();Cal("modal",{calLink:a.getAttribute("data-book"),config:{layout:"month_view",theme:document.documentElement.classList.contains("dark")?"dark":"light"}})});
 document.addEventListener("DOMContentLoaded",function(){[["free","#cal-free","rsprajith/free-call"],["paid","#cal-paid","rsprajith/strategy-session"]].forEach(function(x){if(!document.querySelector(x[1]))return;Cal("init",x[0],{origin:"https://app.cal.com"});Cal.ns[x[0]]("inline",{elementOrSelector:x[1],calLink:x[2],layout:"month_view"});Cal.ns[x[0]]("ui",{theme:document.documentElement.classList.contains("dark")?"dark":"light",layout:"month_view",cssVarsPerTheme:{light:{"cal-brand":"#1A1A1A"},dark:{"cal-brand":"#F2F2E6"}}})})});</script>
 <meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Fira+Code:wght@400;500&amp;family=Fira+Sans:wght@400;500;600&amp;family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400..600&amp;display=swap">
