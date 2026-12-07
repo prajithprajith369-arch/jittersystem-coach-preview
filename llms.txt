@@ -1,0 +1,23 @@
+# JitterSystem
+
+> JitterSystem builds the content, funnels and automation that let coaches charge more for the program they already sell. Founded and run by Prajith (Prajith Parvathi Nandhan), who works directly with each client from Madurai, India.
+
+JitterSystem is one word. Clients are coaches (business, life, fitness, nutrition and online coaches). Every plan includes scripted short and long videos made and posted for the coach. Higher plans add a landing page, CRM, booking, follow-up automation, Meta ads and tracking of which content brings paying clients.
+
+## Pages
+
+- [Home](https://www.jittersystem.com/): what JitterSystem does for coaches, with a free Instagram audit form
+- [Plans and pricing](https://www.jittersystem.com/plans/): Content $496/month, Content + Funnel $979/month, Full system $1,345/month, compared feature by feature
+- [About](https://www.jittersystem.com/about/): Prajith, the founder, and how he works
+- [Book a call](https://www.jittersystem.com/booking/): free 30 minute discovery call, or a 45 minute $20 offer strategy session, both on Google Meet
+
+## Blog
+
+- [Blog](https://www.jittersystem.com/blog/): posts for coaches on content, funnels and pricing
+- [How to charge premium prices for your coaching program](https://www.jittersystem.com/blog/charge-premium-prices-coaching-program/): why low prices keep coaches stuck, and how free value, a low ticket offer and automation support premium pricing
+
+## Optional
+
+- [Privacy policy](https://www.jittersystem.com/privacy-policy/)
+- [Terms](https://www.jittersystem.com/terms/)
+- [Refund policy](https://www.jittersystem.com/refund-policy/)
